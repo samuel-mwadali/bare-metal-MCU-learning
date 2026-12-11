@@ -7,15 +7,15 @@ My **objective** is to understand how MCU operate internally, how software inter
 * **Instructor:** Mitch Davis
 * **Focus:** Bare Metal Microcontroller Programming
 ## Learning Roadmap
-* [] 01. Introduction to Registers
-* [] 02. Setting Registers by Memory Address
-* [] 03. Bare-Bones Microcontroller Programming.
-* [] 04. Bootloaders and Related Concepts
-* [] 05. AVRDUDE and Fuses
-* [] 06. Compilers and Assemblers
-* [] 07. Libraries and the C Preprocessor
-* [] 08. Compilers Optimizers and Bit Operations.
-* [] 09. Review:ATtiny85
+* [ ] 01. Introduction to Registers
+* [ ] 02. Setting Registers by Memory Address
+* [ ] 03. Bare-Bones Microcontroller Programming.
+* [ ] 04. Bootloaders and Related Concepts
+* [ ] 05. AVRDUDE and Fuses
+* [ ] 06. Compilers and Assemblers
+* [ ] 07. Libraries and the C Preprocessor
+* [ ] 08. Compilers Optimizers and Bit Operations.
+* [ ] 09. Review:ATtiny85
 ## Technical Objectives
 1. Understand microcontroller registers and their functions.
 2. Understand memory-mapped hardware peripherals.
